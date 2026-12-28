@@ -1,0 +1,17 @@
+{
+ "name": "unsb_anogan",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC >= 0.6",
+ "metric": "AUROC",
+ "value": 0.9321,
+ "chance": 0.5,
+ "first10_loss": 3.2739,
+ "last10_loss": 2.51644,
+ "gpu_h": 0.005,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 07:39",
+ "notes": "AnoGAN (Schlegl et al. 2017): DCGAN on normal crops (non-saturating), then for each test crop a latent search (40 Adam steps, lr 0.05) minimising 0.9 x residual + 0.1 x discriminator-feature loss; score = that loss; 7433 normal train crops, test 6699 (4848 anomalous), 4000 steps; logged loss = generator loss; seed 777"
+}
